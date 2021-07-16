@@ -1,7 +1,7 @@
 # Steps and Logic Behind Setting up the Vue App
 ## Guided by Tutorial Video: https://www.youtube.com/watch?v=-DyKeMa5tYY&t=477s
 1. $ (In VS Code Terminal) npm install @vue/cli
-2. $ npx vue create m4f-fresh-start
+2. $ npx vue create m4f-fresh-app
 3. Set Up Questions
    1. ? Please pick a preset: Manually select features (to have more versatility in options).
    2. ? Check the features needed for your project: 
