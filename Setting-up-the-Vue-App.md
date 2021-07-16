@@ -23,4 +23,4 @@
    6. ? Pick additional Lint features: Lint on save (not on commit - to catch prettier errors sooner)
    7. ? Where do you prefer placing config for Babel, ESLint, etc.?: in dedicated config files (should avoid overfilling 
       package.json)
-4. (after committing file structure so far to Github) $npx @vue/cli add bootstrap-vue (babel/polyfill? : Y)
+4. (after committing file structure so far to Github) npx @vue/cli add bootstrap-vue (babel/polyfill? : Y)
