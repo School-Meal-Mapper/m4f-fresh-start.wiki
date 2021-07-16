@@ -1,5 +1,5 @@
-# Steps and Logic Behind Setting up the Vue App# 
-## Guided by Tutorial Video: ## https://www.youtube.com/watch?v=-DyKeMa5tYY&t=477s
+# Steps and Logic Behind Setting up the Vue App
+## Guided by Tutorial Video: https://www.youtube.com/watch?v=-DyKeMa5tYY&t=477s
 1. $ (In VS Code Terminal) npm install @vue/cli
 2. $ npx vue create m4f-fresh-start
 3. Set Up Questions
@@ -23,3 +23,4 @@
    6. ? Pick additional Lint features: Lint on save (not on commit - to catch prettier errors sooner)
    7. ? Where do you prefer placing config for Babel, ESLint, etc.?: in dedicated config files (should avoid overfilling 
       package.json)
+4. $npx install @vue/cli bootstrap-vue (babel/polyfill? : Y)
