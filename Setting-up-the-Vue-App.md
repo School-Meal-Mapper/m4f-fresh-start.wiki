@@ -5,7 +5,7 @@
 3. Set Up Questions
    1. ? Please pick a preset: Manually select features (to have more versatility in options).
    2. ? Check the features needed for your project: 
-      1. Choose vue version (Y - to ensure latest version is chosen)
+      1. Choose vue version (Y - to ensure version 2 is chosen to be compatible w BootstrapVue)
       2. Babel (Y - for translation abilities)
       3. TypeScript (N- VS Code already uses it under the hood for autocompletion and it can also be incorporated 
          gradually throughout the project) 
@@ -17,7 +17,7 @@
       8. Linter/Formatter (Y - want to keep using Prettier to help keep formatting clean on the app)
       9. Unit Testing (N - not selected in video)
      10. E2E Testing (N - not selected in video)
-   3. ? Choose version of Vue.js: 3.x (latest)
+   3. ? Choose version of Vue.js: 2.x (**_BootstrapVue NOT compatible w Vue 3.x_**)
    4. ? Use history mode for router? (Y - track changes and versions)
    5. ? Pick a Linter/Formatter config: ESLint + Prettier (used for formatting in previous inheirited version)
    6. ? Pick additional Lint features: Lint on save (not on commit - to catch prettier errors sooner)
