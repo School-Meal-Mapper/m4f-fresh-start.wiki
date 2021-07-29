@@ -54,7 +54,7 @@ Cards are used for the abbreviated details and the expanded details cards in the
   max-width: 850px;
 }
 
-Navbar
+Navbar - We use this for the header
 
 [Buttons](https://bootstrap-vue.org/docs/components/button)
 < Add any notes about particular button styling >
@@ -63,9 +63,9 @@ Many of our buttons have icons included within the button. Learn more about how 
 [the Bootstrap icons page.](https://bootstrap-vue.org/docs/icons)
 
 
-Search Bar
+Search Bar - we use b-form input https://bootstrap-vue.org/docs/components/layout#default-container
 
-Accordian
+Accordian - <b-collapse> 
 
 
 
