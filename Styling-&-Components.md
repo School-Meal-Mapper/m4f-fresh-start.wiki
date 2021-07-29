@@ -1,6 +1,6 @@
-Styling & Components
+# Styling & Components
 
-**Page Layout and Spacing**
+## Page Layout and Spacing
 
 - Header
 - Footer
@@ -8,7 +8,7 @@ Styling & Components
 - Dynamic Sizing
 
 
-**Components**
+## Components
 The M4F app uses off-the-shelf components that are available from Bootstrap. The full list of components can be found on [the Bootstrap components page](https://bootstrap-vue.org/docs/components)
 
 Using components from Bootstrap is preferred because (1) they are easy to deploy and (2) the components are developed with accessibility features in mind and they work well with screen readers.
