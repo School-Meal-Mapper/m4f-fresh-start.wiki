@@ -13,6 +13,8 @@ Translations:
 Initially, we considered 2 strategies for routing users to versions of the M4F pages in languages beyond English. In this example, "sp" is the language code for Spanish content.
 
 **URL strategy 1:** meals4families.org/chccs/lang=?sp
+
+
 **URL strategy 2:** meals4families.org/sp/chccs
 
 We chose Strategy 2, based on advice within this article from Google about creating multi-regional websites: 
