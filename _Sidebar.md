@@ -11,6 +11,7 @@
 * [Theming for Sponsors]()
 * [URLs and the Vue Router]()
 * [i18n & Babel Translations]()
+* [Hosting on Netlify]()
 
 ## Site Features
 * [Address Searching]()
