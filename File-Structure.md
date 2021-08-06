@@ -1,0 +1,80 @@
+Here is the directory tree of the project:  
+```
+.<─(root: m4f-fresh-start)
+├───node_modules
+│   └───(lost of folders)
+├───public
+│   └───images
+└───src
+    ├───assets
+    ├───components
+    │   └───results
+    ├───districtLogos
+    ├───locales
+    ├───plugins
+    ├───router
+    ├───store
+    └───views
+        ├───data_views
+        └───old_pages
+
+```
+
+# Purpose of Each Directory
+
+## /node_modules
+This folder will/should not appear in GitHub. It contains all the files for all the plug-ins the app uses including Vue itself. If you ever run your app locally and get an error about a missing file in `/node_modules`, you should try running in terminal: `npm install`. If that still doesn't fix the issue, you should delete the `/node_modules` folder and trying `npm install` again.
+
+## /public
+This folder contains the root html file that Vue injects your app into. It also contains files that browsers use to render things like the "favicon", which is the icon on your browser's tabs.
+
+### Important Files and Subfolders
+- `/images` - folder containing additional logos and images
+- `index.html` - root html file; In the `<head>` element, this is where you can add additional CSS files and import fonts applied throughout the site, or where you add `<meta>` elements for SEO (search engine optimization) and OpenGraph tags. It is also where you add some CDN-based plugins like FontAwesome, which we use to download a lot of the icons we use.
+- `favicon.ico` - the browser tab's logo
+- `_redirects` - a plain-text file used by Netlify to direct all traffic to index.html rather than other files since M4F is a single-page app where the actual html is injected in
+
+## /src
+
+This is where everything happens! In the `/src`'s root, it contains some important configuration files and JavaScript constants.
+
+- `App.vue` - the main component of any Vue app, it will always be rendered on the page. Therefore, you should only put components and methods that activate no matter what part of the site you are on. It's also a good place to declare global CSS themes.
+
+- `main.js` - the first JS file that is run when the site is loaded. It declares the Vue instance and imports any plug-ins you are using before it starts rendering `App.vue`.
+
+- `backend.js` - declares the `Backend` class which contains static functions for getting data off of our backend (which is currently Google Sheets). Whenever you need to get data from our backend, you should import this class in your Vue components. Feel free to add more functions to this file as our backend expands or changes.
+
+- `allSchoolsData.js` - declares the `allSchoolsBackend` class similar to the regular `backend.js`. However, contains function specifically for checking if a school sponsor is supported. May need to be merged with `backend.js` but it also depends if and how we are moving away from Google Sheets.
+
+- `constants.js` - contains constants like what languages are supported on the site, schools currently selectable from the dropdown, etc. Feel free to add more global constants here as needed.
+
+- `utilities.js` - similar to `constants.js`, but should calculation shortcuts or math-y functions that aren't directly related to a component, but may be used in many components around the site
+
+- `sponsorIndex.js` and `districtData.js` - sponsorIndex.js contains the `sponsorData(abbr)` function, which takes in an abbreviation of a meal sponsor as a string and returns the theming data of that sponsor in a JS object. `districtData.js` is **DEPRECATED**, but it does a similar thing
+    - `districtData.js` is deprecated because it just looks to see if a URL contains 'abbr', even if the 'abbr' might be part of some other sponsor's abbreviation. It also declares a lot of variables floating around in some random scope.
+
+- `i18n.js` - a configuration file for i18n-vue which controls our translation function. Look at their documentation for more info.
+
+
+### /assets and /districtLogos
+
+Contains all of the images and logos used in the site. Currently `/assets` is not being used, but `/districtLogos` should really be moved inside of it.
+
+### /locales
+
+For each of the languages we support there is a JSON file with pre-translated text. The i18n-vue plugin will use these JSON files to translate any static text on the website based on what language the site is currently on.
+
+### /plugins
+
+Only used by Bootstrap-Vue currently, the folder contains plugin files that you do not want to place in `main.js`.
+
+### /router
+
+Contains `index.js` which holds all the routes for the Vue Router. For more information, go to the [Using Vue Router]() page.
+
+### /store
+
+Contains `index.js` which holds set up for VueX. Note that we are not currently using VueX for state management  so we should either decide to remove it to improve performance or switch to using it for things like fetching meal site data.
+
+### /views
+
