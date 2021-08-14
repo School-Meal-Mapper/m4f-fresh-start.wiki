@@ -121,3 +121,7 @@ You can learn more about any of these directives at Vue's official docs: https:/
 </details>
 
 Directives tend to also have a bunch of modifiers that are added on like `v-directive.modifier=""`. These aren't used very often in our codebase but you can learn more about it in the offical docs linked above.
+
+## <script>
+
+Here you will probably find a lot of import statements and most importantly, the definition of the Vue component as a JavaScript object. Here is where you define what variables the Vue component has, what methods it has access to, and what child compon
