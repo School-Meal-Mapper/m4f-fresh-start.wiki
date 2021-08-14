@@ -1,4 +1,5 @@
-Here is the directory tree of the project:  
+# Directory Tree of Project
+
 ```
 .<─(root: m4f-fresh-start)
 ├───node_modules
@@ -78,3 +79,4 @@ Contains `index.js` which holds set up for VueX. Note that we are not currently 
 
 ### /views
 
+Contains Vue components 
