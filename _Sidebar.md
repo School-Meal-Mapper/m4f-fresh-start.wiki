@@ -1,9 +1,9 @@
 ## Getting Started
-* [text](link)
 * [About M4F]()
 * [Design Goals]()
 * [Git and GitHub]()
 * [File Structure]()
+* [Setting Up Your Environment]()
 
 ## Starting to Code
 * [Using Vue.js]()
