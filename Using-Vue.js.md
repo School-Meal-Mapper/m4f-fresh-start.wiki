@@ -124,4 +124,34 @@ Directives tend to also have a bunch of modifiers that are added on like `v-dire
 
 ## `<script>`
 
-Here you will probably find a lot of import statements and most importantly, the definition of the Vue component as a JavaScript object. Here is where you define what variables the Vue component has, what methods it has access to, and what child compon
+Here you will probably find a lot of import statements and most importantly, the definition of the Vue component as a JavaScript object. This object's labels are essentially **options** for this Vue component and tell Vue what variables and methods are unique to this component. Note in our codebase we use *"Object"* syntax for all of these options.
+
+*Example of script section*:
+```js
+export default {
+    components: { TopHeader, CustomTextBox },
+    data() {
+        return {
+            count: 0
+        }
+    },
+    methods: {
+        sendSubmit() {
+            this.$emit('submit', this.count);
+        }
+    }
+}
+```
+
+Based on the official documentation, there are 6 types of options, but you really only need to know a few.
+
+### Variable Data Options
+#### **props** 
+**Details** - Constant variables that are initialized right when the component is declared and are passed to the component by the parent component it is in. Think of this like arguments to a function.
+
+**Syntax** - 
+```js
+props: {
+}
+```
+
