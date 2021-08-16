@@ -130,6 +130,9 @@ Here you will probably find a lot of import statements and most importantly, the
 ```js
 export default {
     components: { TopHeader, CustomTextBox },
+    props: {
+        incrementBy: Integer
+    },
     data() {
         return {
             count: 0
@@ -146,12 +149,102 @@ export default {
 Based on the official documentation, there are 6 types of options, but you really only need to know a few.
 
 ### Variable Data Options
-#### **props** 
-**Details** - Constant variables that are initialized right when the component is declared and are passed to the component by the parent component it is in. Think of this like arguments to a function.
+#### **`props`**
+**Details** - Constant variables that are initialized right when the component is declared and are passed to the component by the parent component it is in. Think of this like arguments to a function. If the value of the prop changes in the parent component, then Vue will rerender the component.
 
 **Syntax** - 
 ```js
 props: {
+    propName: DataType, // eg. Number, Integer, String, Object, etc.
+    propWithExtraOptions: {
+        type: DataType,
+        default: null, // initial value if argument is not stated
+        required: true, // will throw error if argument is not stated,
+        validator: ((val) => val >= 0) // an error checking function to ensure prop is valid 
+    }
 }
 ```
 
+**Initializing props** - in the parent component, you can pass variable props by using the `v-bind:propName` or `:propName` shortcut when declaring the component.
+
+eg.
+```html
+<template>
+    <div>
+        <Polygon sides="3" />
+        <Polygon :sides="userSelectedNumberVariable" />
+    </div>
+</template>
+```
+
+#### **`data`**
+**Details** - declare most of your variables and their initial values here. Whenever a variable here changes, Vue will see if any subcomponents depend on the variable and rerender if necessary -- this is known as making a variable *reactive*.
+
+If you want to declare a constant value, it is best to do so under the `created` option so Vue doesn't waste resources watching the constant.
+
+**Syntax** - note it is a function that returns an object with your variables.
+```js
+data() {
+    return {
+        inputBoxText: '',
+        isLoading: true,
+        numberDisplayed: randomInt(1, 6) // function is only called when component is first rendered
+    }
+}
+```
+
+#### **`computed`**
+**Details** - if you want to calculate a value based on your other variables, you should place the calculation here to improve performance and declutter the `methods` option. Vue caches the result when called, and will only recalculate when it realizes the value changes. When you want to use computed values, you can treat it as a regular variable.
+
+**Syntax** - 
+```js
+computed: {
+    doubledX() {
+        return this.x * 2;
+    },
+    pixelArea() {
+        return this.width * this.height;
+    }
+}
+```
+
+**Using computed** -
+```html
+<template>
+    <p>There are {{ pixelArea }} pixels remaining.</p>
+</template>
+```
+
+#### **`watch`**
+**Details** - tells Vue to do something whenever a reactive variable changes. 
+
+**Syntax** -
+```js
+watch: {
+    nameOfVariableToWatch() {
+        alert('Someone changed this value!');
+    },
+    'use.quotes.if.variable.is.in.object'() {
+        alert('Someone changed a variable deep in an object!');
+    },
+    specialVariableCheck(newVal, oldVal) {
+        if (newVal > oldVal) {
+            alert('this alert only shows up when the newVal of this variable is larger than the oldVal');
+        }
+    }
+}
+```
+
+#### **`methods`**
+**Details** - this is basically where you store all your miscellaneous functions that the component uses. 
+
+Just note that whenever you want to use a method listed here, you must prefix it with `this.`. This is also true if you want to use a variable from `data` or `props` in a method. You must prefix it with `this.`.
+
+**Syntax** - 
+```js
+methods: {
+    search(term) {
+        return this.list
+    }
+}
+```
