@@ -50,7 +50,7 @@ The third modification is a big one and it is known as Vue's **directives**. Dir
 
 You can learn more about any of these directives at Vue's official docs: https://v3.vuejs.org/api/directives.
 
-<details>
+<details open>
 <summary>Click to Expand List</summary>
 
 1. `v-if`, `v-else-if`, `v-else`. Elements with these tags will only render if the JS statement they hold is true. Use them when you need a simple logical choice. Avoid using them when you are making major changes to a component as it may be better to use two different components in that scenario. 
