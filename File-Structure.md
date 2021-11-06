@@ -83,7 +83,7 @@ Contains `index.js` which holds set up for VueX. Note that we are not currently 
 * @media provides styling for specific screen sizes, so the majority code can be for a desktop with coded specifications for mobile. Additionally, @media (prefers-color-scheme: dark) is where dark mode specifications can be made.
 
 Contains Vue components below:
-- `DataWrapper.vue` is how we route all the pages, so the transitions we can make from the general landing to sponsor landing to the map page are through this file.
+- `DataWrapper.vue` is how we route all the pages, so the transitions we can make from the general landing to sponsor landing to the map page are through this file. b-link and :to="{}" is helpful for linking to the next page someone would want to visit. This uses 4 parameters: name which is the file name of the next location, params which contains lang and sponsor. lang is typically set as $route.params.lang and sponsor can vary.
 
 - `MFFLandingPage.vue` is the page the user first visits on https://meals4families.dev. The selection bars for state and school are set up in this file. See methods in the JS part of the file for the algorithm that finds sponsors from our list or reports "Sponsor Not Found". 
 
