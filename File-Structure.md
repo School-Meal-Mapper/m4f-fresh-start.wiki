@@ -79,4 +79,12 @@ Contains `index.js` which holds set up for VueX. Note that we are not currently 
 
 ### /views
 
-Contains Vue components 
+Contains Vue components below:
+- `DataWrapper.vue` is how we route all the pages, so the transitions we can make from the general landing to sponsor landing to the map page are through this file.
+
+- `MFFLandingPage.vue` is the page the user first visits https://meals4families.dev. The selection bars for state and school are set up in this file. See methods in the JS part of the file for the algorithm finding sponsors from our list or reporting "Sponsor Not Found". 
+
+- `SponsorNotFoundPage.vue` provides interested parents with a pre-written message to ask providers to collaborate with M4F.
+
+- `SponsorLandingPage.vue` takes the user to a sponsor-specific page with the same 6 buttons: Learn More About Free Meals, Menu and Special Events, Register for Free School-Year Meals, Get Money for Groceries, Not Your Local Meal Provider?, Need Help? Connect With Us!. Each button takes you to a different page. The file has b-button components for each one as well as icons and links to a specific page.
+
