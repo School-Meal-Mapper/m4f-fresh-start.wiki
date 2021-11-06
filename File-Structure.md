@@ -91,8 +91,16 @@ Contains Vue components below:
 
 - `SponsorLandingPage.vue` takes the user to a sponsor-specific page with the same 6 buttons: Learn More About Free Meals, Menu and Special Events, Register for Free School-Year Meals, Get Money for Groceries, Not Your Local Meal Provider?, Need Help? Connect With Us!. Each button takes you to a different page. The file has b-button components for each one as well as icons and links to a specific page.
 
-- ``
+- `LearnFreeMealsPage.vue` is where the "Learn More About Free Meals" button routes to. b-card-header and b-button are for the question block and b-card-text is for the answer. Because the FAQ's in this file are hardcoded, they are not translatable. One fix could be setting up variables in the locales translations if it remains hardcoded.
 
-- ``
+- `MenuAndInfoPage.vue` is where the "Menu and Special Events" button routes to. b-form-radio-group helps setup the calendar visible on the site.
 
-- ``
+- `SchoolMealsPage.vue` is where the "Register for Free School-Year Meals" button routes to. This is also hardcoded but with sample text taken from the USDA Prototype Applications. Once the information to be posted is finalized, it should be replaced with relevant information.
+
+- `GroceriesPage.vue` is where the "Get Money for Groceries" button routes to. The content was taken from a collection of resources provided by the family team, but it needs more information. There are b-collapse tags to provide a clean and simple frontend, but the structure is vary similar to the LearnFreeMealsPage.vue and FAQ.vue files.
+
+- The "Not Your Local Meal Provider?" buttons routes back to the M4F landing page created with `MFFLandingPage.vue`.
+
+- The `HelpAndConnectPage.vue` button routes back to `SponsorNotFoundPage.vue`. It would be great if we created a space for users to get technical or general help with the site.
+
+- `FAQPage.vue` is the "Questions and Contact Information" button found in the top right corner. The ul and li class create a list of the contact provider's information with href's linking social media. The accordion class, b-card, and b-button block are the structures we import the Google Sheet's FAQ's into. The code before "||" calls the Spanish translation of the question and the code after "||" calls the English version. The answer follows the same format after the closing b-card-header tag. In the JS, mounted() has the calls for the contact information and questions and answers. 
